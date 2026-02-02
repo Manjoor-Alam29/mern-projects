@@ -1,0 +1,50 @@
+<% layout('layouts/boilerplate') -%>
+<body>
+  <div class="row">
+     <div class="col-8 offset-2 mt-3">
+        
+            <h3>Create a new listing</h3>
+            <form method="POST" novalidate class="needs-validation" action="/listings" enctype="multipart/form-data">
+         <div class="mb-3">
+             <label for="title" class="form-label">Title</label>
+             <input required name="listing[title]"  placeholder="Enter title" type="text" class="form-control">
+            <div class="valid-feedback">Title looks good</div>
+            <div class="invalid-feedback">Enter vaild Title</div>
+            </div>
+     <div class="mb-3" >
+                <label for="description" class="form-label">Description</label>
+                <textarea 
+                name="listing[description]"
+                type="text"
+                class="form-control" 
+                required ></textarea>
+                <div class="invalid-feedback">Enter short description</div>
+     </div>
+    
+    <div class="mb-3">
+        <label for="image" class="form-label">Upload Image</label>
+        <input required name="listing[image]" type="file" class="form-control">
+    </div>
+    <div class="row">
+    <div class="mb-3 col-md-4">
+        <label for="price" class="form-label">Price</label>
+        <input required name="listing[price]" placeholder="Enter price"  class="form-control">
+        <div class="invalid-feedback">Enter valid price</div>
+    </div>   
+    <div class="mb-3 col-md-8">
+        <label for="country" class="form-label">Country</label>
+        <input required name="listing[country]" placeholder="Enter country" type="text" class="form-control"> 
+        <div class="invalid-feedback">Enter vaild country</div>
+    </div>  
+    </div>
+    <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input required name="listing[location]" class="form-control" placeholder="Enter location" type="text">
+        <div class="invalid-feedback">Enter valid location</div>
+    </div> 
+    <button class="btn btn-dark add-btn mt-2" >Add</button>
+    <br><br> 
+    </form>
+</div>
+</div>
+</body>
